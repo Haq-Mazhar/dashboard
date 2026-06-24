@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h3{
+            color: cornflowerblue;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+     <h3>Sign Up</h3> 
+
+    <form action="./index.html" method="get"> 
+    <center>
+
+        <input 
+        type="text" 
+        placeholder="Enter UserName" 
+        required  
+        size="30" 
+        name="LOGINUSERNAME" 
+        />
+    </center> <br /> 
+    <center>
+        <input 
+        type="email" 
+        required 
+        placeholder="Enter Your Email"
+        size="30" 
+        name="USEREMAIL" /> 
+    </center> <br /> 
+    <center>
+        <input 
+        type="text" 
+        pattern="^[0-9]{5}-[0-9]{7}-[0-9]{1}$" 
+        size="30" 
+        placeholder="Enter Cnic Number(39101-1234567-9)" 
+        title="Correct Formate With Dashed(39101-1234567-9)" 
+        required > 
+    </center> <br /> 
+    <center> <input type="date" name="" id="" required size="30"> </center> 
+<br> 
+<center>
+        <input type="password" 
+        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@#!?*%@#]).{8,}$" 
+        title="Enter Strong Password Like (one Capital Letter,one Small letter): Abcd123@" 
+        placeholder="Enter Strong Password" 
+        size="30"required > 
+    </center> <br/> 
+
+    <center><button style="color: rgb(13, 55, 196);">SignUp</button></center> <br>
+    <center>  Already have an account? <a href="./index.html">login</a> </center>
+ 
+</form> 
+
+
+</body>
+</html>
+
+
+ 
